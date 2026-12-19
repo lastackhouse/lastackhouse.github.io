@@ -17,6 +17,8 @@ source("R/helpers.R")
 ::: {.wrap}
 ## Gallery
 
+[Fly-throughs and animations that make 3D lidar data easy to understand in talks and outreach.]{.narrow-text}
+
 <!-- The gallery items are listed in data/gallery.yml -->
 
 ```{r}
@@ -95,12 +97,6 @@ Step-by-step manuals for collecting lidar from UAVs and mobile laser scanners in
 Open repositories and living documents so others can reuse my workflows. See [github.com/lastackhouse](https://github.com/lastackhouse).
 :::
 
-::: {.comm-item}
-### Animations and visuals
-[Point clouds in motion]{.meta}
-
-Fly-throughs and animations that make 3D lidar data easy to understand in talks and outreach. Examples are below.
-:::
 :::
 :::
 :::

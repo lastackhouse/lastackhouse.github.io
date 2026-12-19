@@ -12,11 +12,11 @@ library(yaml)
 # Always read the YAML files as UTF-8 so accented letters (é, ü...) work on every computer
 read_yaml <- function(file, ...) yaml::read_yaml(file, fileEncoding = "UTF-8", ...)
 
-# --- Icons for fire / water / forest --------------------------
+# --- Icons for water / forest / fire (this order sets the filter buttons) ---
 ICONS <- list(
-  fire   = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 3.5 5.5 5.6 5.5 10.3a5.5 5.5 0 0 1-11 0c0-2.2 1-3.8 2.2-4.9 0 1.6.8 2.8 2 3.2C10.3 7.6 11 4.6 12 2z"/></svg>',
   water  = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8.5c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2V11c-2.5 0-2.5-2-5-2s-2.5 2-5 2-2.5-2-5-2-2.5 2-5 2zM2 14.5c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2V17c-2.5 0-2.5-2-5-2s-2.5 2-5 2-2.5-2-5-2-2.5 2-5 2z"/></svg>',
-  forest = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l5 7h-2.6l4.1 5.6h-3.3l4.3 5.9H13V22.5h-2V20H4.5l4.3-5.9H5.5l4.1-5.6H7z"/></svg>'
+  forest = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l5 7h-2.6l4.1 5.6h-3.3l4.3 5.9H13V22.5h-2V20H4.5l4.3-5.9H5.5l4.1-5.6H7z"/></svg>',
+  fire   = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 3.5 5.5 5.6 5.5 10.3a5.5 5.5 0 0 1-11 0c0-2.2 1-3.8 2.2-4.9 0 1.6.8 2.8 2 3.2C10.3 7.6 11 4.6 12 2z"/></svg>'
 )
 ELEMENT_NAMES <- c(fire = "Fire", water = "Water", forest = "Forest")
 
