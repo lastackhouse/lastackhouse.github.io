@@ -1,0 +1,54 @@
+# =============================================================
+#  Publications. Your name is bolded automatically.
+#
+#  status:   published or review
+#  link:     leave out (or "") if there isn't one yet
+#  elements: any of fire, water, forest
+#  When a paper is accepted, change its status to published,
+#  set its year and add the link.
+# =============================================================
+
+- status: published
+  year: 2024
+  title: "Enhanced watershed status evaluation: Towards an integrated framework to assess fish habitat in forested watersheds using airborne laser scanning data"
+  authors: Dakin Kuiper, S., Coops, N.C., White, J.C., Hinch, S.G., Tompalski, P., Stackhouse, L.A.
+  venue: Forest Ecology and Management, 555
+  link: https://doi.org/10.1016/j.foreco.2024.121720
+  elements: [water, forest]
+
+- status: published
+  year: 2023
+  title: Modeling instream temperature from solar insolation under varying timber harvesting intensities using RPAS laser scanning
+  authors: Stackhouse, L.A., Coops, N.C., Dakin Kuiper, S., Hinch, S.G., White, J.C., Tompalski, P., Nonis, A., Gergel, S.E.
+  venue: Science of the Total Environment, 912
+  link: https://doi.org/10.1016/j.scitotenv.2023.169459
+  elements: [water, forest]
+
+- status: published
+  year: 2023
+  title: Characterizing riparian vegetation and classifying riparian extent using airborne laser scanning data
+  authors: Stackhouse, L.A., Coops, N.C., White, J.C., Tompalski, P., Hamilton, J., Davis, D.J.
+  venue: Ecological Indicators, 152
+  link: https://doi.org/10.1016/j.ecolind.2023.110366
+  elements: [forest]
+
+- status: review
+  year: TDB
+  title: Integrating multi-source remote sensing data with spatial stream networks for scalable predictions of instream temperature
+  authors: Stackhouse, L.A., Coops, N.C., White, J.C., Tompalski, P., Gergel, S.E., Hinch, S.G.
+  venue: Science of Remote Sensing
+  elements: [water, forest]
+
+- status: review
+  year: TBD
+  title: Impacts to stream surface insolation and riparian vegetation in trout-bearing streams modelled using UAV-acquired LiDAR
+  authors: Stackhouse, L.A., Coops, N.C., Kissinger, B., Achim, A.
+  venue: River Research and Applications
+  elements: [fire, water, forest]
+
+- status: review
+  year: TBD
+  title: Predicting and assessing the distribution of riparian functional elements using airborne laser scanning data
+  authors: Stackhouse, L.A., Coops, N.C., White, J.C., Tompalski, P., Gergel, S.E.
+  venue: "Forestry: An International Journal of Forest Research"
+  elements: [forest]

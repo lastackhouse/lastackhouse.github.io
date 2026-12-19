@@ -1,0 +1,45 @@
+/*-- scss:defaults --*/
+
+// =============================================================
+//  Colours and fonts for the whole site. Change them here.
+// =============================================================
+$paper:   #EEF1EC;   // page background: misty sage-grey
+$paper-2: #E1E8E3;   // tinted panels
+$card:    #F7F8F5;
+$ink:     #24343C;   // deep slate blue text
+$muted:   #5E6E72;
+$line:    #CBD5CF;
+$water:   #6E8FA3;   // rivers & streams
+$forest:  #6F8E7A;   // riparian forestry
+$moss:    #3F5E55;
+$salmon:  #EE8478;   // the pop of colour; also fire
+$salmon-soft: #F8D9D2;
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap');
+
+$font-family-sans-serif: "Source Serif 4", Georgia, serif;
+$headings-font-family: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+$font-size-root: 18px;
+$line-height-base: 1.7;
+
+$body-bg: $paper;
+$body-color: $ink;
+$link-color: $moss;
+$primary: $salmon;
+$navbar-bg: $paper;
+$navbar-fg: $muted;
+$navbar-hl: $ink;
+$footer-bg: $ink;
+
+/*-- scss:rules --*/
+
+// Pass the colours to styles.css
+:root {
+  --paper: #{$paper}; --paper-2: #{$paper-2}; --card: #{$card};
+  --ink: #{$ink}; --muted: #{$muted}; --line: #{$line};
+  --water: #{$water}; --forest: #{$forest}; --moss: #{$moss};
+  --salmon: #{$salmon}; --salmon-soft: #{$salmon-soft};
+  --accent: #{$salmon};
+  --display: #{$headings-font-family};
+  --body: #{$font-family-sans-serif};
+}

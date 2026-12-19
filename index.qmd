@@ -1,0 +1,67 @@
+---
+pagetitle: "Remote sensing of riparian forests and stream systems"
+---
+
+```{r}
+#| include: false
+source("R/helpers.R")
+```
+
+::: {.hero}
+<!-- The photo behind this section is images/web/hinton_river.jpg (set in styles.css, .hero-banner) -->
+::: {.hero-banner}
+::: {.wrap}
+::: {.hero-panel .intro}
+::: {.portrait .intro-photo}
+<div class="frame"><img src="images/headshot2.jpg" alt="Leanna A. Stackhouse"></div>
+:::
+
+::: {.intro-text}
+# Leanna A. Stackhouse
+
+[Postdoctoral Fellow, Integrated Remote Sensing Studio, University of British Columbia]{.where}
+
+::: {.intro-body}
+My research centres on riparian zones, the narrow strips of forest that shade streams and shape the habitat within them. Drawing on airborne and drone lidar and thermal imagery, I map the ecological characteristics unique to these zones, test how well riparian buffers protect stream temperatures, and trace how forest disturbance affects Pacific salmon streams in British Columbia and native trout streams in Alberta. My goal is to turn emerging remote sensing technologies into practical tools for safeguarding these sensitive systems.
+
+I finished my PhD in Forestry at the University of British Columbia in February 2026, where my thesis used airborne laser scanning and thermal imagery to measure riparian vegetation and its effect on stream temperatures. As a postdoc, I use UAV lidar to study how wildfire, forest operations and recreation change the light reaching trout-bearing streams in the Alberta foothills in collaboration with the [Foothills Research Institute](https://friresearch.ca/program/water-and-fish-program) and Université Laval. I also acquired and fused drone and mobile laser scans into digital twins of forest plots for the [Mother Tree Project and Program](https://mothertreeproject.org/).
+
+:::
+
+::: {.actions}
+[See my research](research.qmd){.btn .pop} [Science communication](scicomm.qmd){.btn}
+:::
+:::
+:::
+:::
+:::
+:::
+
+::: {.block .tint}
+::: {.wrap}
+## Elements of my current work
+
+[Most of my projects pull on more than one of these. Pick one to see the related research.]{.narrow-text}
+
+```{r}
+#| output: asis
+threads(
+  water  = "Rivers and streams, in particular thermal regimes, channel structure, and habitat quality for Pacific salmon and trout.",
+  forest = "Riparian vegetation structure and function mapped from airborne and drone-acquired lidar.",
+  fire   = "How wildfire and other forest disturbances impact instream attributes such as light, temperature, and wood recruitment."
+)
+```
+:::
+:::
+
+::: {.block}
+::: {.wrap .narrow .dated}
+## Lately
+
+<!-- Add new items at the top. Put the date in [ ]{.when} -->
+
+- [Summer 2026]{.when} Led field crews across six BC sites for the [Mother Tree Project and Program](https://mothertreeproject.org/), plus repeat drone surveys at Sharples Creek, Alberta.
+- [Feb 2026]{.when} Defended my PhD and started as a postdoctoral fellow in the Integrated Remote Sensing Studio.
+- [Sep 2025]{.when} Presented on mapping riparian multifunctionality at SilviLaser in Quebec City.
+:::
+:::

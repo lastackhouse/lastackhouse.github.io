@@ -1,0 +1,34 @@
+---
+pagetitle: "Publications"
+---
+
+```{r}
+#| include: false
+source("R/helpers.R")
+```
+
+::: {.page-head}
+::: {.wrap}
+# Publications
+
+Peer-reviewed papers and manuscripts in review. Titles link to the journal.
+:::
+:::
+
+::: {.wrap}
+<!-- The papers are listed in data/publications.yml -->
+
+## Peer-reviewed
+
+```{r}
+#| output: asis
+pub_list("published")
+```
+
+## In review
+
+```{r}
+#| output: asis
+pub_list("review")
+```
+:::

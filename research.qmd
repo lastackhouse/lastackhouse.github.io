@@ -1,0 +1,49 @@
+---
+pagetitle: "Research"
+include-in-header:
+  text: '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">'
+---
+
+```{r}
+#| include: false
+source("R/helpers.R")
+```
+
+::: {.page-head}
+::: {.wrap}
+# Research
+
+```{r}
+#| output: asis
+element_filter()
+```
+:::
+:::
+
+::: {.research-band}
+::: {.wrap}
+[]{.element-note aria-live="polite"}
+
+<!-- The projects are listed in data/projects.yml -->
+
+```{r}
+#| output: asis
+project_list()
+```
+:::
+:::
+
+::: {.block}
+::: {.wrap}
+## Field campaigns
+
+[From rivers in the Pacific Northwest to fossil beds in Wyoming, here's an overview of my fieldwork experience.]{.narrow-text}
+
+<!-- The sites, photos and colours are in data/fieldsites.yml -->
+
+```{r}
+#| output: asis
+field_map()
+```
+:::
+:::

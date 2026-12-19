@@ -1,0 +1,106 @@
+---
+pagetitle: "Science communication"
+---
+
+```{r}
+#| include: false
+source("R/helpers.R")
+```
+
+::: {.page-head}
+::: {.wrap}
+# Science communication
+:::
+:::
+
+::: {.block}
+::: {.wrap}
+## Gallery
+
+<!-- The gallery items are listed in data/gallery.yml -->
+
+```{r}
+#| output: asis
+gallery()
+```
+:::
+:::
+
+::: {.block .tint}
+::: {.wrap}
+## Conference talks
+
+<!-- The talks are listed in data/talks.yml -->
+
+```{r}
+#| output: asis
+talk_list()
+```
+:::
+:::
+
+::: {.block}
+::: {.wrap}
+## Workshops and teaching
+
+::: {.comm-grid}
+::: {.comm-item}
+### lidR for forest management
+[Workshop organizer and presenter, Canadian Remote Sensing Symposium, 2023]{.meta}
+
+A hands-on workshop for academics and industry on the lidR package: processing lidar, delineating tree crowns and deriving terrain and vegetation attributes.
+:::
+
+::: {.comm-item}
+### Observing the climate emergency from space
+[Course developer, UBC CONS 449C]{.meta}
+
+Wrote lectures and lab assignments on climate impacts and remote sensing solutions.
+:::
+
+::: {.comm-item}
+### Teaching remote sensing labs
+[Teaching assistant, UBC FRST 340 and CONS 127]{.meta}
+
+Led lab sessions on remote sensing processing for ecosystem management and Earth observation.
+:::
+
+::: {.comm-item}
+### Mapathons at UD
+[Coordinator, University of Delaware, 2019 to 2021]{.meta}
+
+Ran day-long mapping events with the Humanitarian OpenStreetMap Team, producing map data that rescue services use in disaster-affected areas. [Read about our Earth Day mapathon in UDaily](https://www.udel.edu/udaily/2020/april/earth-day-mapathon-environment-epsilon-eta/).
+:::
+
+:::
+:::
+:::
+
+::: {.block .tint}
+::: {.wrap}
+## Open tools and living documents
+
+::: {.comm-grid}
+::: {.comm-item}
+### Lidar field manuals
+[Best-practice guides]{.meta}
+
+Step-by-step manuals for collecting lidar from UAVs and mobile laser scanners in dense forest. [Read the best-practice guide](https://lastackhouse.github.io/IRSS_ULS_MLS_BPG/).
+:::
+
+::: {.comm-item}
+### Code and docs on GitHub
+[R Markdown, Quarto and GitBook]{.meta}
+
+Open repositories and living documents so others can reuse my workflows. See [github.com/lastackhouse](https://github.com/lastackhouse).
+:::
+
+::: {.comm-item}
+### Animations and visuals
+[Point clouds in motion]{.meta}
+
+Fly-throughs and animations that make 3D lidar data easy to understand in talks and outreach. Examples are below.
+:::
+:::
+:::
+:::

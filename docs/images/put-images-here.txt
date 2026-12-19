@@ -1,0 +1,1 @@
+Put your photos here: profile.jpg and the project-*.jpg images named in index.html.

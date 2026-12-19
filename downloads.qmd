@@ -1,0 +1,31 @@
+---
+pagetitle: "Downloads"
+# Hidden for now: remove the next line to publish this page
+draft: true
+---
+
+```{r}
+#| include: false
+source("R/helpers.R")
+```
+
+::: {.page-head}
+::: {.wrap}
+# Downloads
+
+Free icons for talks, posters and teaching. They're SVGs, so they stay sharp at any size and you can recolour them in PowerPoint, Illustrator or Inkscape.
+
+[Free to use under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit *Leanna A. Stackhouse*.]{.licence}
+:::
+:::
+
+::: {.block .tint}
+::: {.wrap}
+<!-- The icons are listed in data/icons.yml -->
+
+```{r}
+#| output: asis
+icon_grid()
+```
+:::
+:::

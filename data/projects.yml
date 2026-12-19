@@ -1,0 +1,86 @@
+# =============================================================
+#  Research projects, shown on the Research page in this order.
+#
+#  elements:    any of fire, water, forest. These decide which
+#               filter buttons show the project.
+#  description and outputs: markdown is fine, e.g. *italics*
+#               and [link text](https://...). Wrap placeholder text in
+#               <span class="draft">...</span> to highlight it in pink.
+#  To add a project, copy a whole block starting with "- title:".
+# =============================================================
+
+- title: Disturbance and light on trout-bearing streams
+  when: 2026 to now
+  place: Foothills Ecoregion, Alberta
+  elements: [fire, water, forest]
+  description: >
+    Wildfire, forest operations and recreation can influence the amount of light reaching the stream surface.
+    With UAV lidar flown across sites with different levels of disturbance, I modeled
+    how much more sunlight reaches the water surface and what that means for trout habitat.
+  outputs: In review at *River Research and Applications*. Field seasons 2024 to 2026 near Hinton, Alberta. Collaboration with fRI Research and Université Laval.
+
+- title: To what extent can riparian regrowth keep salmon streams cool under climate change?
+  when: 2021 to 2026
+  place: Vancouver Island, BC
+  elements: [water, forest]
+  description: >
+    My PhD combined airborne, drone and thermal data with in-stream temperature loggers
+    to predict stream temperatures. The models suggest that letting managed riparian buffers regrow
+    can offset some of the future warming pressure on salmonid thermal regimes.
+  outputs: In review at *Science of Remote Sensing*.
+
+- title: Harvest scenarios and stream temperature
+  when: 2022 to 2023
+  place: Vancouver Island, BC
+  elements: [water, forest]
+  description: >
+    Using drone lidar, I simulated timber harvesting at different intensities in riparian
+    buffers. I then modelled the solar energy that would reach the stream under each
+    scenario, and the warming that would follow.
+  outputs: Published in [*Science of the Total Environment* (2023)](https://doi.org/10.1016/j.scitotenv.2023.169459).
+
+- title: Delineating riparian forest extent through vegetation characteristics unique to riparian zones
+  when: 2021 to 2023
+  place: Coastal BC
+  elements: [forest]
+  description: >
+    Riparian vegetation is hard to tell apart from the surrounding forest from above.
+    I used airborne laser scanning to characterize it and classify riparian extent
+    across coastal watersheds.
+  outputs: Published in [*Ecological Indicators* (2023)](https://doi.org/10.1016/j.ecolind.2023.110366).
+
+- title: Mapping riparian functions at the watershed level in relation to managed buffers
+  when: 2023 to 2025
+  place: British Columbia
+  elements: [forest, water]
+  description: >
+    Riparian forests provide many ecosystem services to streams such as bank stability, recruitable wood, and shade. 
+    This paper predicts these elements across two watersheds and assesses their distribution within and among nested riparian management zones.
+  outputs: In review at *Forestry*. Presented at SilviLaser 2025.
+
+- title: Watershed health for fish habitat
+  when: 2023 to 2024
+  place: British Columbia
+  elements: [water, forest]
+  description: >
+    As a co-author, I contributed to a framework that uses airborne laser scanning to
+    evaluate fish habitat across forested watersheds.
+  outputs: Published in [*Forest Ecology and Management* (2024)](https://doi.org/10.1016/j.foreco.2024.121720).
+
+- title: Digital twins for the Mother Tree Project and Program
+  when: 2026 to now
+  place: Six sites across BC
+  elements: [forest]
+  description: >
+    I acquired drone lidar from above with handheld mobile laser scans from below to build
+    complete 3D models of forest plots under different thinning and retention treatments. This data will help assess the impact of varying thinning treatments on forest regeneration post-harvest.
+  outputs: Field expedition led in 2026. [Best-practice guide](https://lastackhouse.github.io/IRSS_ULS_MLS_BPG/) written for UAV and MLS acquisition.
+
+- title: Cattle, beavers and creek recovery
+  when: 2025 to now
+  place: Sharples Creek, Alberta
+  elements: [water]
+  description: >
+    I acquired repeat drone lidar and thermal surveys to track how stream structure and water quality
+    change under cattle grazing pressure and after beaver dam analogues were installed. 
+  outputs: 2025 & 2026. Collaboration with fRI Research and Université Laval.

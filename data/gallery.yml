@@ -1,0 +1,26 @@
+# =============================================================
+#  Gallery on the Science communication page.
+#
+#  Each item needs a caption and ONE of:
+#    video:   a file in the videos folder (plays when clicked).
+#             poster: optional still image shown before it plays
+#    image:   a file in the images folder
+#    youtube: the video ID, the part after "v=" in a YouTube link
+#    placeholder: text for an empty box (delete once filled)
+# =============================================================
+
+- video: videos/drone-lidar-scan.mp4
+  poster: videos/drone-lidar-scan.jpg
+  caption: "How drone lidar works: a scan swath sweeping over a forested river canyon"
+
+- video: videos/river-flythrough.mp4
+  poster: videos/river-flythrough.jpg
+  caption: Fly-through of a drone lidar point cloud along a gravel-bed river
+
+- video: videos/understory-plot.mp4
+  poster: videos/understory-plot.jpg
+  caption: Pulling the understory out of a lidar scan of a forest plot at John Prince Research Forest
+
+- video: videos/lidar-sidebyside.mp4
+  poster: videos/lidar-sidebyside.jpg
+  caption: "Live from the controller: the lidar point cloud builds up beside the camera view as the drone flies its route along a stream"

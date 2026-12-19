@@ -1,0 +1,119 @@
+# =============================================================
+#  Fieldwork map on the Research page.
+#
+#  projects: one colour and legend name per project.
+#  sites:    one entry per pin. lat/lng are approximate.
+#            photo: path to the picture. Photos in images/field/ are resized
+#            copies so the page loads quickly.
+#            text: markdown works, including [links](https://...).
+#            project is one of the short codes above: phd, fri, mothertree, esi, ud.
+# =============================================================
+
+projects:
+  phd:
+    name: "PhD research"
+    color: "#EE8478"
+  fri:
+    name: "Postdoc with fRI Research"
+    color: "#6E8FA3"
+  mothertree:
+    name: "Postdoc with the Mother Tree Project and Program"
+    color: "#6F8E7A"
+  esi:
+    name: "Elevation Science Institute"
+    color: "#C9A04A"
+  ud:
+    name: "Undergraduate research, University of Delaware"
+    color: "#9C88B0"
+
+sites:
+
+  - name: "Artlish River"
+    region: "Vancouver Island, BC"
+    project: phd
+    years: "2021 to 2024"
+    lat: 50.14
+    lng: -127.06
+    photo: images/field/artlish.jpg
+    text: >
+      One of the two study watersheds from my PhD work, where I examined riparian structure and function with regard to Pacific salmon habitat. The Artlish is home to all five species of Pacific salmon, as well as gorgeous karst caves!
+
+  - name: "Nahmint River"
+    region: "Vancouver Island, BC"
+    project: phd
+    years: "2021 to 2024"
+    lat: 49.07
+    lng: -124.98
+    photo: images/field/nahmint.jpg
+    text: >
+      The second watershed I examined during my PhD, near Alberni Inlet. Here I examined the influence of potential harvesting scenarios on instream temperature using UAV lidar.
+
+  - name: "Hinton"
+    region: "Foothills, Alberta"
+    project: fri
+    years: "2024 to 2026"
+    lat: 53.4
+    lng: -117.57
+    photo: images/field/hinton_drone.jpg
+    text: >
+      Two summer seasons of UAV lidar and thermal imagery over trout-bearing streams with different amounts of nearby wildfire, harvest and recreation disturbance.
+
+  - name: "Sharples Creek"
+    region: "Near Calgary, Alberta"
+    project: fri
+    years: "2024 to 2026"
+    lat: 51.05
+    lng: -114.3
+    photo: images/field/bda.jpg
+    text: >
+      Repeat drone lidar and thermal surveys of tributaries under cattle grazing pressure, and of how the creek changed after beaver dam analogues were installed.
+
+  - name: "Malcolm Knapp Research Forest"
+    region: "Maple Ridge, BC"
+    project: mothertree
+    years: "2026"
+    lat: 49.28
+    lng: -122.57
+    photo: images/field/mkrf.jpg
+    text: >
+      Drone lidar from above and handheld mobile laser scanning from below, fused into digital twins of thinning and retention plots.
+
+  - name: "Alex Fraser Research Forest"
+    region: "Williams Lake, BC"
+    project: mothertree
+    years: "2026"
+    lat: 52.14
+    lng: -122.14
+    photo: images/field-alex-fraser.jpg
+    text: >
+      Interior Douglas-fir plots scanned from above and below to compare how different retention treatments change forest structure.
+
+  - name: "John Prince Research Forest"
+    region: "Fort St. James, BC"
+    project: mothertree
+    years: "2026"
+    lat: 54.65
+    lng: -124.4
+    photo: images/field/jprf.jpg
+    text: >
+      The northernmost Mother Tree site I surveyed, with UAV and mobile lidar collected across harvest treatments.
+
+  - name: "Bighorn Basin"
+    region: "Wyoming, USA"
+    project: esi
+    years: "2017 to 2019"
+    lat: 44.5
+    lng: -108.05
+    photo: images/field/dinosaurs.jpg
+    text: >
+      Where it all started. I spent several weeks across three summers excavating and jacketing Jurassic fossils with [Elevation Science Institute](https://elevationscience.org/). This experience later led to my undergraduate thesis, where I examined areas of potential fossil-bearing sediments using Landsat imagery and machine learning techniques.
+
+  - name: "White Clay Creek"
+    region: "Newark, Delaware, USA"
+    project: ud
+    years: "2019"
+    lat: 39.73
+    lng: -75.77
+    photo: images/field-white-clay.jpg
+    text: >
+      A summer of river work as an undergraduate. I measured grain sizes, tracked RFID-tagged cobbles to see how far floods moved them, and mapped bank heights with GPS.

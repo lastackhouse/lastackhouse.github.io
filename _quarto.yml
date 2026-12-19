@@ -1,0 +1,58 @@
+# =============================================================
+#  Website settings
+#  Render the whole site with:  quarto render   (or the Render
+#  button in RStudio / Positron). The finished site goes in docs/.
+# =============================================================
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - images/
+    - videos/
+    - files/
+    - downloads/
+
+website:
+  title: "Leanna A. Stackhouse"
+  site-url: https://lastackhouse.github.io
+  description: "Leanna A. Stackhouse uses lidar and thermal imagery to study riparian forests, streams and wildfire."
+  favicon: images/favicon.svg
+  search: false
+  page-navigation: false
+  navbar:
+    background: light
+    title: "Leanna A. Stackhouse"
+    logo: images/logo.png
+    logo-alt: "Leanna A. Stackhouse logo"
+    right:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Science communication
+        href: scicomm.qmd
+      # Downloads is hidden for now. To bring it back, delete the # at the
+      # start of the next two lines and remove draft: true from downloads.qmd
+      # - text: Downloads
+      #   href: downloads.qmd
+      - text: CV
+        href: cv.qmd
+
+format:
+  html:
+    theme: [default, theme.scss]
+    css: styles.css
+    page-layout: custom
+    section-divs: false
+    anchor-sections: false
+    smooth-scroll: true
+    include-after-body:
+      - _footer.html
+      - text: '<script src="js/site.js"></script>'
+
+execute:
+  echo: false
+  warning: false
+  message: false

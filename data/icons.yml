@@ -1,0 +1,8 @@
+# =============================================================
+#  Free icons on the Downloads page.
+#  Save each .svg in downloads/icons/ and add an entry here.
+# =============================================================
+
+- name: Point cloud tree
+  file: downloads/icons/pointcloud_tree_rainbow.svg
+  text: A visualization of a tree scanned with lidar.

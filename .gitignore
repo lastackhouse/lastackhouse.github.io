@@ -1,0 +1,8 @@
+.quarto/
+/_site/
+*_files/
+.Rhistory
+.Rproj.user/
+
+/.quarto/
+**/*.quarto_ipynb

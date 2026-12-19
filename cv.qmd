@@ -1,0 +1,148 @@
+---
+pagetitle: "CV"
+---
+
+::: {.page-head}
+::: {.wrap}
+# CV
+
+The highlights are below. The full version is a PDF.
+
+<!-- Save your CV as files/CV.pdf. Remove your date of birth and citizenship first, since this page is public. -->
+[Download CV (PDF)](files/CV.pdf){.btn .pop}
+:::
+:::
+
+::: {.wrap}
+
+<!--
+  Each section is a ::: {.cv-section} block with a heading and one ::: {.cv-body} block.
+  Each job or degree is a ::: {.entry} block. Copy one to add another.
+-->
+
+::: {.cv-section}
+## Education
+
+::: {.cv-body}
+::: {.entry}
+### PhD in Forestry
+[University of British Columbia, 2026]{.org}
+
+Thesis: Assessment of riparian vegetation structure, function, and impact on stream temperatures using airborne laser scanning and thermal imagery.
+:::
+
+::: {.entry}
+### Graduate Certificate in GIS
+[University of Delaware, 2021]{.org}
+:::
+
+::: {.entry}
+### BA in Geological Sciences, with Distinction
+[University of Delaware, 2021]{.org}
+
+Thesis: Qualifying fossil-bearing deposits in the Bighorn Basin of Wyoming using Landsat-8 imagery and machine learning.
+:::
+:::
+:::
+
+::: {.cv-section}
+## Research experience
+
+::: {.cv-body}
+::: {.entry}
+### Postdoctoral Fellow
+[Integrated Remote Sensing Studio, UBC, with Université Laval, 2026 to now]{.org}
+
+UAV lidar assessment of wildfire, forest operations and recreation impacts on trout-stream light regimes in the Alberta foothills. UAV and mobile laser scanning fusion for the [Mother Tree Project and Program](https://mothertreeproject.org/).
+:::
+
+::: {.entry}
+### PhD Candidate
+[Integrated Remote Sensing Studio, UBC, 2021 to 2026]{.org}
+
+Riparian vegetation and stream thermal regimes from airborne and drone lidar; thermal imagery validated with in-stream sensors.
+:::
+
+::: {.entry}
+### Science and Technology Summer Scholar
+[University of Delaware, 2020]{.org}
+:::
+
+::: {.entry}
+### Undergraduate Research Assistant
+[University of Delaware, 2019]{.org}
+
+Grain-size analysis and RFID-tagged cobble tracking for flood transport.
+:::
+
+::: {.entry}
+### DENIN Scholar
+[Delaware Environmental Institute, 2019]{.org}
+:::
+
+::: {.entry}
+### Field Crew
+[Elevation Science Institute, Bighorn Basin, 2017 to 2019]{.org}
+:::
+:::
+:::
+
+::: {.cv-section}
+## Fieldwork leadership
+
+::: {.cv-body}
+::: {.entry}
+### Lead, British Columbia and Alberta
+[2026]{.org}
+
+Six-site expedition for the Mother Tree Project and Program, plus repeat surveys at Sharples Creek.
+:::
+
+::: {.entry}
+### Lead, Hinton, Alberta
+[2024 to 2026]{.org}
+
+Two summer seasons of UAV lidar and thermal imagery over trout-bearing streams.
+:::
+
+::: {.entry}
+### Lead, Vancouver Island
+[2021 to 2024]{.org}
+
+Three summers of PhD fieldwork across two watersheds.
+:::
+:::
+:::
+
+::: {.cv-section}
+## Awards
+
+::: {.dated}
+- [2023 to 2026]{.when} President's Academic Excellence Initiative PhD Award, UBC
+- [2024]{.when} First place, Three Minute Thesis, Integrated Remote Sensing Studio
+- [2024]{.when} Adrian Weber Memorial Scholarship in Forest Ecology, UBC
+- [2024]{.when} WELDWOOD of Canada Limited H. Richard Whittall Scholarship, UBC
+- [2024]{.when} Mary and David Macaree Fellowship, UBC
+- [2023]{.when} Three Minute Thesis Finalist, Canadian Remote Sensing Symposium
+- [2022]{.when} Three Minute Thesis Finalist, UBC
+- [2021]{.when} Department of Earth Sciences Special Merit Award, University of Delaware
+- [2019]{.when} Woman of Promise Award, University of Delaware
+- [2018]{.when} Alumni Association Academic Enrichment Award, University of Delaware
+:::
+:::
+
+::: {.cv-section}
+## Skills
+
+::: {.cv-body}
+- R, Python and Google Earth Engine; ArcGIS Pro, QGIS and ENVI
+- Lidar processing in CloudCompare, LAStools, lidR and FARO Connect; drone processing in DJI Terra and Agisoft Metashape
+- Flying UAVs for lidar, RGB and thermal capture in complex forest terrain
+- Mobile and terrestrial laser scanning, and fusing them with UAV lidar
+- Machine learning classification from satellite indices and lidar metrics
+- Open code and documentation on GitHub with R Markdown, Quarto and GitBook
+- Languages: English (native), Italian (conversational)
+:::
+:::
+
+:::
